@@ -1,6 +1,30 @@
 [
   {
     "column_A_greek": [
+      "λείριο"
+    ],
+    "column_B_russian": [
+      "лилия"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "бот.",
+    "column_F_date": "2026-12-04",
+    "_id": "1796394845469m260s"
+  },
+  {
+    "column_A_greek": [
+      "σαρκοφάγος"
+    ],
+    "column_B_russian": [
+      "плотоядный"
+    ],
+    "column_D_part_of_speech": "прил.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-04",
+    "_id": "17963940871118jplr"
+  },
+  {
+    "column_A_greek": [
       "λαχταριστός"
     ],
     "column_B_russian": [
