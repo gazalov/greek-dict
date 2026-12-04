@@ -1,6 +1,321 @@
 [
   {
     "column_A_greek": [
+      "λαχταριστός"
+    ],
+    "column_B_russian": [
+      "аппетитный"
+    ],
+    "column_D_part_of_speech": "прил.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-04",
+    "_id": "1796392314694m6p7f"
+  },
+  {
+    "column_A_greek": [
+      "πτυσσόμενος"
+    ],
+    "column_B_russian": [
+      "складной"
+    ],
+    "column_D_part_of_speech": "прил.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-04",
+    "_id": "1796391192823136za"
+  },
+  {
+    "column_A_greek": [
+      "σκαμπό"
+    ],
+    "column_B_russian": [
+      "табурет"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-04",
+    "_id": "17963908216179ux3e"
+  },
+  {
+    "column_A_greek": [
+      "αποξηραίνω"
+    ],
+    "column_B_russian": [
+      "высушивать"
+    ],
+    "column_D_part_of_speech": "глагол",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-04",
+    "_id": "17963898774208l0gh"
+  },
+  {
+    "column_A_greek": [
+      "επικάλυψη"
+    ],
+    "column_B_russian": [
+      "покрытие"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-04",
+    "_id": "1796389584240gv1ab"
+  },
+  {
+    "column_A_greek": [
+      "ώριμος"
+    ],
+    "column_B_russian": [
+      "спелый"
+    ],
+    "column_D_part_of_speech": "прил.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-04",
+    "_id": "1796388316597u0b5u"
+  },
+  {
+    "column_A_greek": [
+      "στυφός"
+    ],
+    "column_B_russian": [
+      "терпкий, вяжущий",
+      "Είναι στυφό στη γεύση - Это вяжет рот."
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-04",
+    "_id": "179638828421601duw"
+  },
+  {
+    "column_A_greek": [
+      "συστατικά"
+    ],
+    "column_B_russian": [
+      "рекомендация"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-04",
+    "_id": "1796387861177k8d07"
+  },
+  {
+    "column_A_greek": [
+      "μπουκίτσα"
+    ],
+    "column_B_russian": [
+      "кусочек"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-04",
+    "_id": "1796387527446pizer"
+  },
+  {
+    "column_A_greek": [
+      "τριμάρω"
+    ],
+    "column_B_russian": [
+      "подравнивать, подстригать"
+    ],
+    "column_D_part_of_speech": "глагол",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-04",
+    "_id": "1796372482043v4vw1"
+  },
+  {
+    "column_A_greek": [
+      "συνωστισμός"
+    ],
+    "column_B_russian": [
+      "давка, теснота"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-03",
+    "_id": "17962873916608z6kn"
+  },
+  {
+    "column_A_greek": [
+      "περιπολώ"
+    ],
+    "column_B_russian": [
+      "патрулировать"
+    ],
+    "column_D_part_of_speech": "глагол",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-02",
+    "_id": "179622385709210j5q"
+  },
+  {
+    "column_A_greek": [
+      "Είσαι με τα σωστά σού;",
+      "Είσαι στα καλά σου;"
+    ],
+    "column_B_russian": [
+      "Ты в своем уме?"
+    ],
+    "column_D_part_of_speech": "выраж.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-02",
+    "_id": "1796221569754mg1sw"
+  },
+  {
+    "column_A_greek": [
+      "παστός"
+    ],
+    "column_B_russian": [
+      "соленый (в смысле засоленный)"
+    ],
+    "column_D_part_of_speech": "прил.",
+    "column_E_area": [
+      "общ",
+      "кулин."
+    ],
+    "column_F_date": "2026-12-02",
+    "_id": "1796221201928hp81g"
+  },
+  {
+    "column_A_greek": [
+      "τουρσί"
+    ],
+    "column_B_russian": [
+      "маринованный"
+    ],
+    "column_D_part_of_speech": "прил.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-02",
+    "_id": "1796221155910tbzql"
+  },
+  {
+    "column_A_greek": [
+      "άλμη"
+    ],
+    "column_B_russian": [
+      "рассол"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "кулин.",
+    "column_F_date": "2026-12-02",
+    "_id": "1796218385296561mr"
+  },
+  {
+    "column_A_greek": [
+      "αντιλέγω"
+    ],
+    "column_B_russian": [
+      "возражать"
+    ],
+    "column_D_part_of_speech": "глагол",
+    "column_E_area": "общ",
+    "column_F_date": "2026-11-30",
+    "_id": "17960379716292el4w"
+  },
+  {
+    "column_A_greek": [
+      "μέρισμα"
+    ],
+    "column_B_russian": [
+      "дивиденд"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": [
+      "юр.",
+      "бухг.",
+      "фин."
+    ],
+    "column_F_date": "2026-11-27",
+    "_id": "1795789318346unw89"
+  },
+  {
+    "column_A_greek": [
+      "διαλαμβάνω"
+    ],
+    "column_B_russian": [
+      "содержать, заключать в себе"
+    ],
+    "column_D_part_of_speech": "глагол",
+    "column_E_area": [
+      "общ",
+      "юр."
+    ],
+    "column_F_date": "2026-11-24",
+    "_id": "1795535391189g23s7"
+  },
+  {
+    "column_A_greek": [
+      "πλαίσιο"
+    ],
+    "column_B_russian": [
+      "свод правил"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "юр.",
+    "column_F_date": "2026-11-24",
+    "_id": "1795534995061nzbwy"
+  },
+  {
+    "column_A_greek": [
+      "αναθεώρηση"
+    ],
+    "column_B_russian": [
+      "пересмотр"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-11-24",
+    "_id": "1795534809587wtsd6"
+  },
+  {
+    "column_A_greek": [
+      "νάρκα"
+    ],
+    "column_B_russian": [
+      "мина"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-11-24",
+    "_id": "1795523476319rifd3"
+  },
+  {
+    "column_A_greek": [
+      "έως ότου…"
+    ],
+    "column_B_russian": [
+      "до тех пор пока"
+    ],
+    "column_D_part_of_speech": "мест.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-11-24",
+    "_id": "17955233352434ou6f"
+  },
+  {
+    "column_A_greek": [
+      "στενό"
+    ],
+    "column_B_russian": [
+      "пролив"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": [
+      "общ",
+      "мор."
+    ],
+    "column_F_date": "2026-11-24",
+    "_id": "1795523278240gmp47"
+  },
+  {
+    "column_A_greek": [
+      "αποκλεισμός"
+    ],
+    "column_B_russian": [
+      "исключение, изъятие"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-11-24",
+    "_id": "1795516948348hsvcu"
+  },
+  {
+    "column_A_greek": [
       "συναρμολόγηση"
     ],
     "column_B_russian": [
@@ -2743,7 +3058,10 @@
       "налогоплательщик"
     ],
     "column_D_part_of_speech": "сущ.",
-    "column_E_area": "юр.",
+    "column_E_area": [
+      "юр.",
+      "бухг."
+    ],
     "column_F_date": "2026-07-27",
     "_id": "1785148523175unlp3"
   },
@@ -5759,7 +6077,8 @@
       "εστίαση"
     ],
     "column_B_russian": [
-      "пир, званный обед"
+      "пир, званный обед",
+      "фокус, концентрация"
     ],
     "column_D_part_of_speech": "сущ.",
     "column_E_area": "общ",
@@ -19839,7 +20158,10 @@
       "исполнять (обязательства)"
     ],
     "column_D_part_of_speech": "глагол",
-    "column_E_area": "юр.",
+    "column_E_area": [
+      "общ",
+      "юр."
+    ],
     "column_F_date": "2025-10-10",
     "_id": "17709708249920loq7"
   },
@@ -29537,7 +29859,8 @@
       "έκθεση"
     ],
     "column_B_russian": [
-      "сочинение, изложение, пересказ"
+      "сочинение, изложение, пересказ",
+      "отчет"
     ],
     "column_D_part_of_speech": "сущ.",
     "column_E_area": "общ",
@@ -31685,7 +32008,10 @@
       "компенсация"
     ],
     "column_D_part_of_speech": "сущ.",
-    "column_E_area": "общ",
+    "column_E_area": [
+      "общ",
+      "юр."
+    ],
     "column_F_date": "2025-07-24",
     "_id": "1770970824993odlk8"
   },
@@ -35743,19 +36069,6 @@
   },
   {
     "column_A_greek": [
-      "εκπληρώνω"
-    ],
-    "column_B_russian": [
-      "выполнять",
-      "исполнять"
-    ],
-    "column_D_part_of_speech": "глагол",
-    "column_E_area": "общ",
-    "column_F_date": "2025-06-16",
-    "_id": "17709708249930ulcw"
-  },
-  {
-    "column_A_greek": [
       "καθίσταμαι"
     ],
     "column_B_russian": [
@@ -37035,7 +37348,8 @@
       "έδαφος"
     ],
     "column_B_russian": [
-      "территория"
+      "территория",
+      "κερδίζω έδαφος - завоевывать позиции"
     ],
     "column_D_part_of_speech": "сущ.",
     "column_E_area": "общ",
@@ -41392,7 +41706,10 @@
       "операция"
     ],
     "column_D_part_of_speech": "сущ.",
-    "column_E_area": "юр.",
+    "column_E_area": [
+      "юр.",
+      "бухг."
+    ],
     "column_F_date": "2025-05-06",
     "_id": "1770970824993bhtkp"
   },
@@ -45536,7 +45853,7 @@
       "υγρός"
     ],
     "column_B_russian": [
-      "жидкий"
+      "жидкий, влажный"
     ],
     "column_D_part_of_speech": "прил.",
     "column_E_area": "общ",
@@ -48713,7 +49030,7 @@
       "δημητριακά"
     ],
     "column_B_russian": [
-      "хлопья"
+      "хлопья, злаки"
     ],
     "column_D_part_of_speech": "сущ.",
     "column_E_area": "кулин.",
@@ -49908,7 +50225,9 @@
       "αποτελούμαι"
     ],
     "column_B_russian": [
-      "состоять (из - από)"
+      "состоять (из - από)",
+      "Ο κωδικός ασφαλείας αποτελείται από έξι ψηφία. ",
+      "Код безопасности состоит из шести цифр"
     ],
     "column_D_part_of_speech": "глагол",
     "column_E_area": "общ",
@@ -55100,7 +55419,7 @@
       "άπαχος"
     ],
     "column_B_russian": [
-      "нежирный"
+      "нежирный, обезжиренный"
     ],
     "column_D_part_of_speech": "прил.",
     "column_E_area": "общ",
@@ -59395,10 +59714,14 @@
       "διανέμω"
     ],
     "column_B_russian": [
-      "распределять"
+      "распределять",
+      "распределять (в т.ч. чистую прибыль)"
     ],
     "column_D_part_of_speech": "глагол",
-    "column_E_area": "общ",
+    "column_E_area": [
+      "общ",
+      "юр."
+    ],
     "column_F_date": "2025-02-07",
     "_id": "1770970824995ss22q"
   },
