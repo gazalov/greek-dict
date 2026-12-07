@@ -1,6 +1,66 @@
 [
   {
     "column_A_greek": [
+      "συνταξιοδοτικό"
+    ],
+    "column_B_russian": [
+      "пенсионная реформа, пенсионный вопрос"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-07",
+    "_id": "1796665205204qst8f"
+  },
+  {
+    "column_A_greek": [
+      "εφαρμοστέος"
+    ],
+    "column_B_russian": [
+      "подлежащий применению"
+    ],
+    "column_D_part_of_speech": "прил.",
+    "column_E_area": "юр.",
+    "column_F_date": "2026-12-07",
+    "_id": "17966459200274lw2v"
+  },
+  {
+    "column_A_greek": [
+      "πληγή"
+    ],
+    "column_B_russian": [
+      "бегство, несчастье"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-07",
+    "_id": "1796639781830gnso0"
+  },
+  {
+    "column_A_greek": [
+      "ηνία"
+    ],
+    "column_B_russian": [
+      "вожжи, бразды"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-07",
+    "_id": "1796637732741hdyff"
+  },
+  {
+    "column_A_greek": [
+      "επανεξέταση"
+    ],
+    "column_B_russian": [
+      "пересмотр"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-07",
+    "_id": "1796634935204068nc"
+  },
+  {
+    "column_A_greek": [
       "λείριο"
     ],
     "column_B_russian": [
@@ -3395,7 +3455,7 @@
       "χορήγηση"
     ],
     "column_B_russian": [
-      "выдача"
+      "выдача, предоставление"
     ],
     "column_D_part_of_speech": "сущ.",
     "column_E_area": "общ",
@@ -26858,7 +26918,8 @@
       "υπόκειμαι"
     ],
     "column_B_russian": [
-      "подлежать"
+      "подлежать",
+      "подчиняться"
     ],
     "column_D_part_of_speech": "глагол",
     "column_E_area": "общ",
