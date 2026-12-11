@@ -1,6 +1,86 @@
 [
   {
     "column_A_greek": [
+      "με αφορμή"
+    ],
+    "column_B_russian": [
+      "в связи, по случаю"
+    ],
+    "column_D_part_of_speech": "выраж.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-11",
+    "_id": "17969929470365lz2h"
+  },
+  {
+    "column_A_greek": [
+      "στίγμα"
+    ],
+    "column_B_russian": [
+      "ориентир, точка, отметка",
+      "δίνω το στίγμα - обозначать направление, задавать ориентир"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-11",
+    "_id": "179699286748729pzk"
+  },
+  {
+    "column_A_greek": [
+      "συντελεστής"
+    ],
+    "column_B_russian": [
+      "ставка (налоговая напр.)"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": [
+      "юр.",
+      "бухг."
+    ],
+    "column_F_date": "2026-12-09",
+    "_id": "1796825987826925dc"
+  },
+  {
+    "column_A_greek": [
+      "орган"
+    ],
+    "column_B_russian": [
+      "αρχή",
+      "компетентный орган - αρμόδια αρχή"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": [
+      "общ",
+      "юр."
+    ],
+    "column_F_date": "2026-12-09",
+    "_id": "1796819238455yaenf"
+  },
+  {
+    "column_A_greek": [
+      "επιβλέπω"
+    ],
+    "column_B_russian": [
+      "надзирать"
+    ],
+    "column_D_part_of_speech": "глагол",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-09",
+    "_id": "1796818426047w84ej"
+  },
+  {
+    "column_A_greek": [
+      "απολυτήριο"
+    ],
+    "column_B_russian": [
+      "атестат"
+    ],
+    "column_D_part_of_speech": "сущ.",
+    "column_E_area": "общ",
+    "column_F_date": "2026-12-09",
+    "_id": "1796809564305vsssw"
+  },
+  {
+    "column_A_greek": [
       "συνταξιοδοτικό"
     ],
     "column_B_russian": [
@@ -65224,7 +65304,8 @@
       "σύνολο"
     ],
     "column_B_russian": [
-      "совокупность"
+      "совокупность",
+      "целое"
     ],
     "column_D_part_of_speech": "сущ.",
     "column_E_area": "общ",
